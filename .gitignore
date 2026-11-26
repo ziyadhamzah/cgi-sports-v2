@@ -3,11 +3,11 @@ node_modules/
 out/
 build/
 coverage/
-.env
-.env.*
-!.env.example
-!.env.local.example
 *.log
 .DS_Store
-.vercel
+.vercel/
 *.tsbuildinfo
+.env*
+!.env.example
+!.env.local.example
+
